@@ -1,0 +1,5 @@
+{
+  "name": "Round Robin Tournament Manager",
+  "description": "An application to manage round-robin tournaments, calculate rankings, track history, and provide statistics. It also includes a coin toss feature and allows for data import/export.",
+  "requestFramePermissions": []
+}
